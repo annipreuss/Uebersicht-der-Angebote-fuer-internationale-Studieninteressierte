@@ -73,7 +73,7 @@ window.HZB_INHALTE = {
         },
         {
           text: "Nein",
-          weiter: "kein-studium",
+          weiter: "keine-hzb",
         }
       ]
     },
@@ -409,7 +409,17 @@ window.HZB_INHALTE = {
 
     /* ============================ ERGEBNISSE ============================ */
 
-    "kein-studium": {
+	  "keine-hzb": {
+	  typ: "ergebnis",
+	  bereich: "Empfehlung",
+	  titel: "Dein Weg zum Studium",
+	  beschreibung: "Für ein Studium an der Hochschule Karlsruhe benötigst du eine Hochschulzugangsberechtigung (HZB). Auf Grundlage deiner Angaben erfüllst du diese Voraussetzung aktuell leider noch nicht. Deshalb ist eine Zulassung zum Studium derzeit nicht möglich.\n\nDas bedeutet aber nicht, dass du deinen Studienwunsch aufgeben musst! Je nach deinem bisherigen Bildungsweg gibt es verschiedene Möglichkeiten, eine Hochschulzugangsberechtigung zu erwerben und dich so auf dein Wunschstudium in Deutschland vorzubereiten.\n\nDu möchtest wissen, welche Möglichkeiten für dich infrage kommen und wie deine nächsten Schritte aussehen könnten? Schreib' doch eine E-Mail an <a href='mailto:studienberatung@h-ka.de'>studienberatung@h-ka.de</a>! Wir beraten dich gern persönlich und helfen dir dabei, deinen weiteren Bildungsweg zu planen.\n\nWir wünschen dir viel Erfolg auf deinem Weg zum Studium!",
+      farbe: "#d72305",
+	  link: "https://www.h-ka.de/zentrale-studienberatung/ueberblick",
+	  linktext: "Anlaufstelle für Studieninteressierte"
+	},
+		  
+	  "kein-studium": {
       typ: "ergebnis",
       bereich: "Empfehlung",
       titel: "Gut vorbereitet ins Studium starten",
